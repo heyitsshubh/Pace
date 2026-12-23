@@ -188,16 +188,3 @@ Distributed under the MIT License. See `LICENSE` for more information.
 - Built with ❤️ and way too much ☕
 
 ---
-
-<div align="center">
-
-### ⭐ Star this repo if you found it useful!
-
-**Made with 💪 by [Rachit Daksh](https://github.com/dauntlessdaksh)**
-
-<br/>
-
-[![GitHub followers](https://img.shields.io/github/followers/dauntlessdaksh?style=social)](https://github.com/dauntlessdaksh)
-[![Twitter Follow](https://img.shields.io/twitter/follow/Rachit Daksh?style=social)](https://x.com/dauntlessdaksh)
-
-</div>
