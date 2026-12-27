@@ -91,8 +91,7 @@
 ## 🎬 Demo
 
 <div align="center">
-
-https://github.com/dauntlessdaksh/pacee/raw/main/Doc/ScreenRecording_12-25-2025%2002-59-31_1_compressed.mp4
+/raw/main/Doc/ScreenRecording_12-25-2025%2002-59-31_1_compressed.mp4
 
 *Watch Pace in action! 🏃‍♂️*
 
@@ -130,7 +129,7 @@ https://github.com/dauntlessdaksh/pacee/raw/main/Doc/ScreenRecording_12-25-2025%
 
 ```bash
 # Clone the repo
-git clone https://github.com/dauntlessdaksh/pacee.git
+git clone https://github.com/heyitsshubh/pacee.git
 
 # Open in Xcode
 cd Pace
